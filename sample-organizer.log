@@ -1,0 +1,9 @@
+2026-12-22 18:00:00 - INFO - Starting LIVE organization
+2026-12-22 18:00:00 - INFO - MOVED: sample_photo.jpg -> Images/sample_photo.jpg
+2026-12-22 18:00:00 - INFO - MOVED: sample_document.pdf -> Documents/sample_document.pdf
+2026-12-22 18:00:00 - INFO - MOVED: sample_video.mp4 -> Videos/sample_video.mp4
+2026-12-22 18:00:00 - INFO - MOVED: sample_audio.mp3 -> Audio/sample_audio.mp3
+2026-12-22 18:00:00 - INFO - MOVED: sample_code.py -> Code/sample_code.py
+2026-12-22 18:00:00 - INFO - MOVED: sample_unknown.xyz -> Others/sample_unknown.xyz
+2026-12-22 18:00:00 - INFO - MOVED: sample_archive.zip -> Archives/sample_archive.zip
+2026-12-22 18:00:00 - INFO - Finished. Moved=7, Previewed=0, Errors=0
